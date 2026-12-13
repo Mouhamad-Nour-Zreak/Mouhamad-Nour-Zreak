@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mouhamad-nour-zreak-250605386"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/mouhamad-nour-zreak"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:eng.n.zureik369@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://codeforces.com/profile/MNourZsy"><img src="https://img.shields.io/badge/Codeforces-1E3A8A?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/></a>
   <img src="https://img.shields.io/badge/Open_to-AI_%2F_ML_Engineer_roles-6366F1?style=for-the-badge" alt="Open to AI / ML Engineer roles"/>
