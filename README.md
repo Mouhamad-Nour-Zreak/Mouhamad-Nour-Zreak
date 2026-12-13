@@ -1,63 +1,145 @@
-# 💫 About Me:
-I’m Mohamad Nour Zureik, an AI & Software Engineer passionate about building intelligent solutions and efficient software systems. I enjoy working across different technologies, from machine learning and algorithms to full-stack development, with a focus on creating clean, practical, and impactful projects.
+<!-- ═══════════════════════════  HEADER  ═══════════════════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:6366F1&height=230&section=header&text=Mouhamad%20Nour%20Zreak&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20LLM%20Agents%20%C2%B7%20RAG%20%C2%B7%20Knowledge%20Graphs&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Mouhamad Nour Zreak — AI Engineer"/>
+</p>
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/MNourZureiq) 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mohamad_nour_zureik) 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A66C2.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamad-nour-zureik-250605386/) 
-[![Codeforces](https://img.shields.io/badge/Codeforces-%23000000.svg?logo=codeforces&logoColor=white)](https://codeforces.com/profile/MNourZsy) 
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mhmdnwrzryq36@gmail.com)
+<p align="center">
+  <a href="https://github.com/Mouhamad-Nour-Zreak">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=1000&color=6366F1&center=true&vCenter=true&width=640&lines=Building+LLM+agents+that+reason+-+not+just+respond;Grounding+every+answer+in+evidence+with+RAG;Turning+knowledge+graphs+into+explainable+AI;Measuring+before+choosing+-+evaluation+first" alt="Typing tagline"/>
+  </a>
+</p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/mouhamad-nour-zreak-250605386"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:eng.n.zureik369@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://codeforces.com/profile/MNourZsy"><img src="https://img.shields.io/badge/Codeforces-1E3A8A?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/></a>
+  <img src="https://img.shields.io/badge/Open_to-AI_%2F_LLM_Engineer_roles-6366F1?style=for-the-badge" alt="Open to AI / LLM Engineer roles"/>
+</p>
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) 
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![OpenGL](https://img.shields.io/badge/OpenGL-%23FFFFFF.svg?style=for-the-badge&logo=opengl)
-![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) 
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) 
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) 
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) 
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) 
-![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) 
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white)
-![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) 
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white)
-![Responsive](https://img.shields.io/badge/Responsive-Design-0A66C2?style=for-the-badge&logo=responsive&logoColor=white)
-![SEO](https://img.shields.io/badge/SEO-Compatible-34A853?style=for-the-badge&logo=google&logoColor=white)
-![Clean Code](https://img.shields.io/badge/Clean%20Code-4CAF50?style=for-the-badge&logo=eslint&logoColor=white)
+<br>
 
+## `> whoami`
 
+```python
+class MouhamadNourZreak(AIEngineer):
+    """I build AI systems that can explain their answers."""
 
+    role      = "AI Engineer"
+    focus     = ["LLM Agents", "Retrieval-Augmented Generation", "Knowledge Graphs"]
+    craft     = ["Python", "FastAPI", "LangChain", "Clean, modular architecture"]
+    education = "B.Eng. Information Technology Engineering (AI) · Damascus University · 2026"
+    languages = {"Arabic": "native", "English": "C1"}
+    based_in  = "Damascus, Syria"
+    open_to   = "AI / LLM Engineer roles · remote or on-site"
 
+    def principles(self):
+        return {
+            "Measure before choosing": "benchmark the options, then decide on data",
+            "Explainable by design":   "every score traceable to the evidence behind it",
+            "Engineered to ship":      "async services, containers, reproducible pipelines",
+        }
+```
 
-# 📊 Stats:
-![](https://github-readme-stats.vercel.app/api?username=Mohamad-Nour-Zureik&theme=shadow_blue&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Mohamad-Nour-Zureik&theme=shadow_blue&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamad-Nour-Zureik&theme=shadow_blue&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<br>
 
----
-[![](https://visitcount.itsvg.in/api?id=Mohamad-Nour-Zureik&icon=0&color=0)](https://visitcount.itsvg.in)
+## 🧭 What I build
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 Agentic systems</h3>
+      LLM agents with explicit control flow (state machines, tool use, orchestration) so behaviour stays predictable, testable and adaptive in real time.
+    </td>
+    <td width="50%" valign="top">
+      <h3>📚 Retrieval &amp; grounding</h3>
+      RAG pipelines (chunking, multilingual embeddings, vector search, hybrid retrieval) that answer from the source, not from model memory.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🕸️ Knowledge &amp; reasoning</h3>
+      Ontologies, knowledge graphs and rule-based expert systems that give LLMs structure and give decisions a clear audit trail.
+    </td>
+    <td width="50%" valign="top">
+      <h3>📏 Evaluation</h3>
+      LLM-as-a-Judge, claim-level scoring and head-to-head benchmarks (BM25 vs. embeddings vs. fuzzy matching), so results are deterministic and reproducible.
+    </td>
+  </tr>
+</table>
+
+<br>
+
+## 🎓 Graduation project · OfficiallyHired
+
+> **An AI platform for job-interview practice and assessment.** It reads a candidate's CV and target role, runs a live technical interview led by an AI agent, and returns a detailed, explainable performance report.
+
+```mermaid
+flowchart LR
+    A["📄 CV + Job description"] --> B["🧠 LLM profiling pipeline"]
+    B --> C[("🕸️ Skill knowledge graph")]
+    C --> D{"🎯 Gap analysis<br/>& screening"}
+    D --> E["🤖 FSM interviewer agent"]
+    E --> F["⚖️ Claim-level scoring engine"]
+    F --> G["📊 Explainable report"]
+
+    classDef core fill:#1E3A8A,stroke:#6366F1,color:#ffffff;
+    classDef data fill:#0F172A,stroke:#6366F1,color:#ffffff;
+    class A,G data;
+    class B,C,D,E,F core;
+```
+
+| | My contribution |
+|---|---|
+| **Profiling** | Async LLM pipeline that extracts skills, experience and seniority, maps them onto a skill ontology / knowledge graph, sets priority interview topics and makes the initial screening decision |
+| **Matching research** | Benchmarked BM25, embeddings, fuzzy matching and LLM-as-a-Judge to choose the most accurate skill-matching method on data |
+| **Interviewer agent** | Finite-state-machine agent that asks adaptive follow-up questions matched to the candidate's level in real time |
+| **Evaluation engine** | Splits each answer into claims and scores them deterministically on **5 criteria** (accuracy · completeness · clarity · coherence · depth), validated on **15 simulated interviews / 214 questions** |
+
+<sub>Python · FastAPI · LangChain · Gemini / OpenAI · Weaviate · Sentence-Transformers · Docker · microservices</sub>
+
+<br>
+
+## 🧰 Toolbox
+
+<p align="center"><b>Core engineering</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,fastapi,pytorch,tensorflow,sklearn,docker,postgres,mysql,firebase,git,github&perline=11" alt="Core engineering stack"/>
+</p>
+
+<p align="center"><b>LLMs &amp; retrieval</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/OpenAI_API-0F172A?style=for-the-badge" alt="OpenAI API"/>
+  <img src="https://img.shields.io/badge/Gemini-1E3A8A?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
+  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" alt="Groq"/>
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+  <br>
+  <img src="https://img.shields.io/badge/Weaviate-00A67E?style=for-the-badge" alt="Weaviate"/>
+  <img src="https://img.shields.io/badge/ChromaDB-6366F1?style=for-the-badge" alt="ChromaDB"/>
+  <img src="https://img.shields.io/badge/Sentence--Transformers-3B82F6?style=for-the-badge" alt="Sentence-Transformers"/>
+  <img src="https://img.shields.io/badge/Knowledge_Graphs-334155?style=for-the-badge" alt="Knowledge Graphs"/>
+  <img src="https://img.shields.io/badge/BM25_%C2%B7_Semantic_Search-334155?style=for-the-badge" alt="BM25 and semantic search"/>
+</p>
+
+<p align="center"><b>Also fluent in</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,laravel,php,java,cpp,cs,js,react&perline=9" alt="Additional languages and frameworks"/>
+</p>
+
+<br>
+
+## 🔭 Right now
+
+- **Focused on:** agentic workflows, retrieval evaluation and knowledge-graph-grounded LLMs
+- **Ask me about:** RAG design trade-offs, LLM-as-a-Judge, skill ontologies, explainable scoring
+- **Looking for:** a team building production AI where reliability matters as much as capability
+
+<br>
+
+<p align="center">
+  <i>"Make AI you can audit."</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:1E3A8A,100:0F172A&height=120&section=footer" width="100%" alt=""/>
+</p>
