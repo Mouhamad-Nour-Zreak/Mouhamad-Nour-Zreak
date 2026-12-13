@@ -1,11 +1,15 @@
 <!-- ═══════════════════════════  HEADER  ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:6366F1&height=230&section=header&text=Mouhamad%20Nour%20Zreak&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20LLM%20Agents%20%C2%B7%20RAG%20%C2%B7%20Knowledge%20Graphs&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Mouhamad Nour Zreak — AI Engineer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:6366F1&height=230&section=header&text=Mouhamad%20Nour%20Zreak&fontSize=52&fontColor=FFFFFF&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Agentic%20Systems%20%C2%B7%20RAG%20Systems%20%C2%B7%20Machine%20Learning%20%C2%B7%20Deep%20Learning&descSize=17&descAlignY=57&animation=fadeIn" width="100%" alt="Mouhamad Nour Zreak — AI Engineer · Agentic Systems · RAG Systems · Machine Learning · Deep Learning"/>
+</p>
+
+<p align="center">
+  <b>⚙️ Exploring MLOps &amp; DevOps</b> &nbsp;·&nbsp; <i>taking AI from notebook to production</i>
 </p>
 
 <p align="center">
   <a href="https://github.com/Mouhamad-Nour-Zreak">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=1000&color=6366F1&center=true&vCenter=true&width=640&lines=Building+LLM+agents+that+reason+-+not+just+respond;Grounding+every+answer+in+evidence+with+RAG;Turning+knowledge+graphs+into+explainable+AI;Measuring+before+choosing+-+evaluation+first" alt="Typing tagline"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=1000&color=6366F1&center=true&vCenter=true&width=660&lines=Building+agentic+systems+that+plan+and+act;Grounding+every+answer+in+evidence+with+RAG;Training+ML+and+deep+learning+models+that+generalise;Learning+MLOps+and+DevOps+to+ship+AI+reliably" alt="Typing tagline"/>
   </a>
 </p>
 
@@ -13,7 +17,7 @@
   <a href="https://www.linkedin.com/in/mouhamad-nour-zreak-250605386"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:eng.n.zureik369@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://codeforces.com/profile/MNourZsy"><img src="https://img.shields.io/badge/Codeforces-1E3A8A?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/></a>
-  <img src="https://img.shields.io/badge/Open_to-AI_%2F_LLM_Engineer_roles-6366F1?style=for-the-badge" alt="Open to AI / LLM Engineer roles"/>
+  <img src="https://img.shields.io/badge/Open_to-AI_%2F_ML_Engineer_roles-6366F1?style=for-the-badge" alt="Open to AI / ML Engineer roles"/>
 </p>
 
 <br>
@@ -22,47 +26,48 @@
 
 ```python
 class MouhamadNourZreak(AIEngineer):
-    """I build AI systems that can explain their answers."""
+    """I build AI systems that act, reason and stay grounded."""
 
     role      = "AI Engineer"
-    focus     = ["LLM Agents", "Retrieval-Augmented Generation", "Knowledge Graphs"]
-    craft     = ["Python", "FastAPI", "LangChain", "Clean, modular architecture"]
+    focus     = ["Agentic Systems", "RAG Systems", "Machine Learning", "Deep Learning"]
+    craft     = ["Python", "FastAPI", "LangChain", "PyTorch", "TensorFlow", "Clean architecture"]
+    exploring = ["MLOps", "DevOps", "CI/CD", "Containers & deployment"]
     education = "B.Eng. Information Technology Engineering (AI) · Damascus University · 2026"
     languages = {"Arabic": "native", "English": "C1"}
     based_in  = "Damascus, Syria"
-    open_to   = "AI / LLM Engineer roles · remote or on-site"
+    open_to   = "AI / ML Engineer roles · remote or on-site"
 
     def principles(self):
         return {
             "Measure before choosing": "benchmark the options, then decide on data",
-            "Explainable by design":   "every score traceable to the evidence behind it",
-            "Engineered to ship":      "async services, containers, reproducible pipelines",
+            "Explainable by design":   "every output traceable to the evidence behind it",
+            "Built to ship":           "from notebook to reliable, containerised service",
         }
 ```
 
 <br>
 
-## 🧭 What I build
+## 🧭 What I work on
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>🤖 Agentic systems</h3>
-      LLM agents with explicit control flow (state machines, tool use, orchestration) so behaviour stays predictable, testable and adaptive in real time.
+      LLM agents with explicit control flow (state machines, tool use, orchestration) that plan, act and adapt in real time while staying predictable and testable.
     </td>
     <td width="50%" valign="top">
-      <h3>📚 Retrieval &amp; grounding</h3>
-      RAG pipelines (chunking, multilingual embeddings, vector search, hybrid retrieval) that answer from the source, not from model memory.
+      <h3>📚 RAG systems</h3>
+      Retrieval pipelines (chunking, multilingual embeddings, vector and hybrid search, knowledge graphs) that answer from the source, not from model memory.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🕸️ Knowledge &amp; reasoning</h3>
-      Ontologies, knowledge graphs and rule-based expert systems that give LLMs structure and give decisions a clear audit trail.
+      <h3>🧠 Machine &amp; deep learning</h3>
+      From regression and classical ML to neural networks in PyTorch and TensorFlow, evaluated rigorously with deterministic, reproducible metrics.
     </td>
     <td width="50%" valign="top">
-      <h3>📏 Evaluation</h3>
-      LLM-as-a-Judge, claim-level scoring and head-to-head benchmarks (BM25 vs. embeddings vs. fuzzy matching), so results are deterministic and reproducible.
+      <h3>⚙️ MLOps &amp; DevOps <sub>· exploring</sub></h3>
+      Docker, CI/CD and deployment pipelines: learning to take models from notebook to a production service that runs reliably.
     </td>
   </tr>
 </table>
@@ -101,12 +106,12 @@ flowchart LR
 
 ## 🧰 Toolbox
 
-<p align="center"><b>Core engineering</b></p>
+<p align="center"><b>AI &amp; ML engineering</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,fastapi,pytorch,tensorflow,sklearn,docker,postgres,mysql,firebase,git,github&perline=11" alt="Core engineering stack"/>
+  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,fastapi,postgres,mysql,firebase,git,github&perline=10" alt="AI and ML engineering stack"/>
 </p>
 
-<p align="center"><b>LLMs &amp; retrieval</b></p>
+<p align="center"><b>Agents, LLMs &amp; retrieval</b></p>
 <p align="center">
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
   <img src="https://img.shields.io/badge/OpenAI_API-0F172A?style=for-the-badge" alt="OpenAI API"/>
@@ -121,6 +126,11 @@ flowchart LR
   <img src="https://img.shields.io/badge/BM25_%C2%B7_Semantic_Search-334155?style=for-the-badge" alt="BM25 and semantic search"/>
 </p>
 
+<p align="center"><b>MLOps &amp; DevOps · learning path</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=docker,linux,bash,githubactions,kubernetes&perline=5" alt="MLOps and DevOps learning path"/>
+</p>
+
 <p align="center"><b>Also fluent in</b></p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=flutter,dart,laravel,php,java,cpp,cs,js,react&perline=9" alt="Additional languages and frameworks"/>
@@ -130,14 +140,15 @@ flowchart LR
 
 ## 🔭 Right now
 
-- **Focused on:** agentic workflows, retrieval evaluation and knowledge-graph-grounded LLMs
-- **Ask me about:** RAG design trade-offs, LLM-as-a-Judge, skill ontologies, explainable scoring
+- **Building with:** agentic workflows, RAG pipelines and ML/DL models
+- **Learning:** MLOps and DevOps (containers, CI/CD, deployment) to ship AI reliably
+- **Ask me about:** agent design, RAG trade-offs, LLM-as-a-Judge, explainable evaluation
 - **Looking for:** a team building production AI where reliability matters as much as capability
 
 <br>
 
 <p align="center">
-  <i>"Make AI you can audit."</i>
+  <i>"Make AI you can audit, and ship it."</i>
 </p>
 
 <p align="center">
